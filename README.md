@@ -29,15 +29,15 @@ Here are some ideas to get you started:
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tyeom)](https://github.com/anuraghazra/github-readme-stats)
 
 ### 🔭 I’m currently working on
-- .Net developer (C# / WPF, ASP.NET Core)
+- .Net developer (Windows App / Backend) (C# / WPF, ASP.NET Core)
 - Node.js (Backend)
 - Flutter
 
 ### 💬 Languages
 ![C#](https://img.shields.io/badge/C%23-Winform-bb69b4)
 ![C#](https://img.shields.io/badge/C%23-WPF-bb69b4)
-![C#](https://img.shields.io/badge/C%23-ASP.NET%20Core-bb69b4)
-![JavaScript](https://img.shields.io/badge/JavaScript-node.js-bb69b4)
+![C#](https://img.shields.io/badge/C%23-ASP.NET%20Core(BE)-bb69b4)
+![TypeScript](https://img.shields.io/badge/TypeScript-nest.js-bb69b4)
 ![Dart](https://img.shields.io/badge/Dart-Flutter-bb69b4)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Android-bb69b4)
 
